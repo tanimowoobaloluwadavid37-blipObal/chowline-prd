@@ -1,45 +1,30 @@
-function getMonthName(number) {
-  const months = [
-    'January',
-    'February',
-    'March',
-    'April',
-    'May',
-    'June',
-    'July',
-    'August',
-    'September',
-    'October',
-    'November',
-    'December'
-  ];
-
-  if (number === 1) {
-    return months[0];
-  } else if (number === 2) {
-    return months[1];
-  } else if (number === 3) {
-    return months[2];
-  } else if (number === 4) {
-    return months[3];
-  } else if (number === 5) {
-    return months[4];
-  } else if (number === 6) {
-    return months[5];
-  } else if (number === 7) {
-    return months[6];
-  } else if (number === 8) {
-    return months[7];
-  } else if (number === 9) {
-    return months[8];
-  } else if (number === 10) {
-    return months[9];
-  } else if (number === 11) {
-    return months[10];
-  } else if (number === 12) {
-    return months[11];
+function getMonthName(month) {
+  if (month === 1) {
+    return "January";
+  } else if (month === 2) {
+    return "February";
+  } else if (month === 3) {
+    return "March";
+  } else if (month === 4) {
+    return "April";
+  } else if (month === 5) {
+    return "May";
+  } else if (month === 6) {
+    return "June";
+  } else if (month === 7) {
+    return "July";
+  } else if (month === 8) {
+    return "August";
+  } else if (month === 9) {
+    return "September";
+  } else if (month === 10) {
+    return "October";
+  } else if (month === 11) {
+    return "November";
+  } else if (month === 12) {
+    return "December";
   } else {
-    return 'Invalid month';
+    return "Invalid Month";
   }
 }
 
